@@ -1,0 +1,11 @@
+﻿__pycache__/
+*.pyc
+.spark-warehouse/
+metastore_db/
+.derby.log
+logs/
+*.log
+data/output/
+data/bronze/
+data/silver/
+data/gold/
